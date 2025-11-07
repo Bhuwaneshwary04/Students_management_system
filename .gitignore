@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+env/
+
+# Database export or Excel files
+*.xlsx
+*.csv
+
+# IDE/Editor settings
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
